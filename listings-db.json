@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T14:00:00Z",
+  "lastUpdated": "2026-11-29T14:03:43Z",
   "listings": {
     "1": {
       "name": "Tongue River Valley Ranch",
@@ -2763,6 +2763,338 @@
       "image_url": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=900&q=70&auto=format&fit=crop",
       "image_is_real": false,
       "id": "94"
+    },
+    "95": {
+      "name": "Cave Valley Ranch",
+      "location": "White Pine County, Nevada",
+      "lat": 39.05,
+      "lng": -114.85,
+      "price_usd": 22000000,
+      "acres": 3460,
+      "land_type": "recreational/hunting",
+      "source": "Hall and Hall",
+      "url": "https://hallhall.com/property-for-sale/nevada/cave-valley-ranch/a09Nu00000Fabq1/",
+      "days_on_market": null,
+      "water_features": "Not detailed in listing; ranch relies on Great Basin springs/range water across 45,000+ total acres (3,460 deeded + 42,000 BLM lease)",
+      "mineral_rights": "unknown",
+      "conservation_easement": "unknown",
+      "conservation_easement_notes": "Listing makes no mention of a conservation easement; large associated BLM grazing leasehold suggests no private CE, but status is unconfirmed.",
+      "notes": "Premier trophy elk hunting/cattle ranch 45 mi south of Ely in the Mount Grafton Wilderness area. Carries a long-established annual allocation of six NV landowner elk tags valid across 112+ miles of hunt units 221-223, plus a 5,900 sqft owner's lodge.",
+      "id": "95",
+      "price_per_acre": 6358.38,
+      "date_added": "2026-11-29",
+      "amenities": [
+        {
+          "icon": "\ud83c\udff9",
+          "label": "Hunting/wildlife"
+        },
+        {
+          "icon": "\u26f0\ufe0f",
+          "label": "Mountain/views"
+        }
+      ],
+      "image_url": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=900&q=70&auto=format&fit=crop",
+      "image_is_real": false
+    },
+    "96": {
+      "name": "Niobrara River Irrigation & Grass Ranch",
+      "location": "Cherry County, Nebraska",
+      "lat": 42.75,
+      "lng": -101.9,
+      "price_usd": 20000000,
+      "acres": 12530,
+      "land_type": "ranch",
+      "source": "Hall and Hall",
+      "url": "https://hallhall.com/property-for-sale/nebraska/niobrara-river-irrigation-grass-ranch/a09Nu00000JjVMT/",
+      "days_on_market": null,
+      "water_features": "Two miles of Niobrara River frontage, 675\u00b1 center-pivot irrigated acres, 1,000\u00b1 acres sub-irrigated meadows, underground pipeline/windmills/solar wells",
+      "mineral_rights": "unknown",
+      "conservation_easement": "unknown",
+      "conservation_easement_notes": "No conservation easement mentioned in listing materials; status unconfirmed.",
+      "notes": "13,167\u00b1 total acre (12,530\u00b1 deeded) Sandhills cattle operation in the nation's top cattle-producing county, bisected by the Niobrara River. Supports an 800-head year-round cow-calf program with extensive irrigation and livestock water infrastructure. Distinct from the previously-tracked, much smaller Niobrara River Ranch (ID 89).",
+      "id": "96",
+      "price_per_acre": 1596.17,
+      "date_added": "2026-11-29",
+      "amenities": [
+        {
+          "icon": "\ud83c\udfde\ufe0f",
+          "label": "River"
+        },
+        {
+          "icon": "\ud83d\udca6",
+          "label": "Irrigation"
+        },
+        {
+          "icon": "\ud83d\udc04",
+          "label": "Livestock infrastructure"
+        }
+      ],
+      "image_url": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=900&q=70&auto=format&fit=crop",
+      "image_is_real": false
+    },
+    "97": {
+      "name": "Rubpost Ranch",
+      "location": "Trego County, Kansas",
+      "lat": 39.0,
+      "lng": -99.85,
+      "price_usd": 3500000,
+      "acres": 1032,
+      "land_type": "recreational/hunting",
+      "source": "Whitetail Properties",
+      "url": "https://www.land.com/property/1031.7-acres-in-trego-county-kansas/29218795/",
+      "days_on_market": null,
+      "water_features": "Saline River runs directly through the property",
+      "mineral_rights": "unknown",
+      "conservation_easement": "unknown",
+      "conservation_easement_notes": "No conservation easement mentioned in listing; status unconfirmed.",
+      "notes": "1,032-acre Kansas hunting property with proven trophy whitetail (180-190 class bucks) and mule deer history along the Saline River corridor. Includes 226 acres tillable and 37 acres CRP/native grass plus established improvements.",
+      "id": "97",
+      "price_per_acre": 3391.47,
+      "date_added": "2026-11-29",
+      "amenities": [
+        {
+          "icon": "\ud83c\udfde\ufe0f",
+          "label": "River"
+        },
+        {
+          "icon": "\ud83c\udff9",
+          "label": "Hunting/wildlife"
+        }
+      ],
+      "image_url": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=900&q=70&auto=format&fit=crop",
+      "image_is_real": false
+    },
+    "98": {
+      "name": "Black River Timber",
+      "location": "Clarendon County, South Carolina",
+      "lat": 33.72,
+      "lng": -80.1,
+      "price_usd": 1100000,
+      "acres": 1345,
+      "land_type": "recreational/hunting",
+      "source": "AFM Real Estate",
+      "url": "https://www.afmrealestate.com/properties/1345-acres-land-for-sale-in-clarendon-county-south-carolina/black-river-timber",
+      "days_on_market": null,
+      "water_features": "Over 5,000 ft of road paralleling the Black River with direct river access",
+      "mineral_rights": "unknown",
+      "conservation_easement": "true",
+      "conservation_easement_notes": "Confirmed: approximately 1,295 of the 1,345 acres are enrolled in the USDA Wetlands Reserve Program (WRP) easement protecting bottomland hardwoods/wetlands in perpetuity; the remaining ~50 acres are unencumbered.",
+      "notes": "Turn-key hunting/fishing retreat along the Black River. NOTE: the $1.1M asking price is for a one-half partnership interest in the property (subject to a General Partnership Agreement and remaining-partner approval), not outright fee-simple ownership of the full tract.",
+      "id": "98",
+      "price_per_acre": 817.84,
+      "date_added": "2026-11-29",
+      "amenities": [
+        {
+          "icon": "\ud83c\udfde\ufe0f",
+          "label": "River"
+        },
+        {
+          "icon": "\ud83c\udf32",
+          "label": "Timber/forest"
+        },
+        {
+          "icon": "\ud83c\udff9",
+          "label": "Hunting/wildlife"
+        }
+      ],
+      "image_url": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=900&q=70&auto=format&fit=crop",
+      "image_is_real": false
+    },
+    "99": {
+      "name": "Headwaters Tracts A & B",
+      "location": "Colleton County, South Carolina",
+      "lat": 32.85,
+      "lng": -80.95,
+      "price_usd": 4425000,
+      "acres": 1067,
+      "land_type": "timberland",
+      "source": "Land.com",
+      "url": "https://www.land.com/property/1067-acres-in-colleton-county-south-carolina/29350507/",
+      "days_on_market": null,
+      "water_features": "not specified in listing",
+      "mineral_rights": "unknown",
+      "conservation_easement": "false",
+      "conservation_easement_notes": "Listing explicitly describes the property as 'unencumbered, professionally managed timberland' in the SC Lowcountry -- no conservation easement.",
+      "notes": "Recently listed 1,066-acre professionally managed timberland tract in the SC Lowcountry, priced well below county median ($4,147/acre vs $5,923/acre county median).",
+      "id": "99",
+      "price_per_acre": 4147.14,
+      "date_added": "2026-11-29",
+      "amenities": [
+        {
+          "icon": "\ud83c\udf32",
+          "label": "Timberland"
+        }
+      ],
+      "image_url": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=900&q=70&auto=format&fit=crop",
+      "image_is_real": false
+    },
+    "100": {
+      "name": "East Malta Ranch",
+      "location": "Phillips County, Montana",
+      "lat": 48.35,
+      "lng": -107.6,
+      "price_usd": 13200000,
+      "acres": 11689,
+      "land_type": "ranch",
+      "source": "United Country",
+      "url": "https://farms.unitedcountry.com/properties/mt/east-malta-ranch-phillips-county-montana/1151343/",
+      "days_on_market": null,
+      "water_features": "Irrigation from the Malta Ditch (484\u00b1 acres, expandable), Beaver Creek access, borders Bowdoin National Wildlife Refuge",
+      "mineral_rights": "unknown",
+      "conservation_easement": "unknown",
+      "conservation_easement_notes": "No conservation easement mentioned in listing; status unconfirmed.",
+      "notes": "11,689-acre multi-use Montana ranch (5,780 ac grassland, 1,143 ac irrigated farmland, 1,646 ac dryland farm, plus 3,120 ac BLM lease) 12 miles east of Malta. Balanced farm/cattle operation with strong hunting/recreation potential bordering Bowdoin NWR.",
+      "id": "100",
+      "price_per_acre": 1129.27,
+      "date_added": "2026-11-29",
+      "amenities": [
+        {
+          "icon": "\ud83c\udfde\ufe0f",
+          "label": "River"
+        },
+        {
+          "icon": "\ud83d\udca6",
+          "label": "Irrigation"
+        },
+        {
+          "icon": "\ud83d\udc04",
+          "label": "Livestock infrastructure"
+        }
+      ],
+      "image_url": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=900&q=70&auto=format&fit=crop",
+      "image_is_real": false
+    },
+    "101": {
+      "name": "76 Cattle Ranch (Outpost 76 Ranch)",
+      "location": "Hopkins County, Texas",
+      "lat": 33.14,
+      "lng": -95.6,
+      "price_usd": 11970000,
+      "acres": 1017.73,
+      "land_type": "ranch",
+      "source": "Mossy Oak Properties",
+      "url": "https://www.mossyoakproperties.com/property/outpost-76-ranch-1-017-73-acre-premier-northeast-texas-cattle-operation-hopkins-texas/118900/",
+      "days_on_market": null,
+      "water_features": "Extensive on-site water resources supporting a large-scale cattle feeding operation",
+      "mineral_rights": "unknown",
+      "conservation_easement": "unknown",
+      "conservation_easement_notes": "No conservation easement mentioned in listing; status unconfirmed.",
+      "notes": "1,017.73-acre Northeast Texas cattle feeding/finishing operation southeast of Sulphur Springs, converted from a historic dairy (cattle on the land since ~1976) into a premium Angus-Wagyu program with three covered feed barns.",
+      "id": "101",
+      "price_per_acre": 11761.47,
+      "date_added": "2026-11-29",
+      "amenities": [
+        {
+          "icon": "\ud83d\udc04",
+          "label": "Livestock infrastructure"
+        },
+        {
+          "icon": "\ud83c\udfe0",
+          "label": "Improvements"
+        }
+      ],
+      "image_url": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=900&q=70&auto=format&fit=crop",
+      "image_is_real": false
+    },
+    "102": {
+      "name": "Trails End Ranch",
+      "location": "Rutherford & Bedford Counties, Tennessee",
+      "lat": 35.73,
+      "lng": -86.47,
+      "price_usd": 8037035,
+      "acres": 1071.61,
+      "land_type": "ranch",
+      "source": "Mossy Oak Properties",
+      "url": "https://www.mossyoakproperties.com/property/8100-eaton-hollow-rd-rutherford-tennessee/106934/",
+      "days_on_market": null,
+      "water_features": "Jake Branch Creek, multiple spring-fed creeks and ponds, frontage on the Middle Fork Stones River",
+      "mineral_rights": "unknown",
+      "conservation_easement": "unknown",
+      "conservation_easement_notes": "No conservation easement mentioned in listing; status unconfirmed.",
+      "notes": "1,072-acre Middle Tennessee tract spanning two scenic valleys near I-24, offered at $7,500/acre. Versatile for cattle/equestrian operation, family compound, or recreational use; close to rapidly growing Nashville-area corridor.",
+      "id": "102",
+      "price_per_acre": 7499.96,
+      "date_added": "2026-11-29",
+      "amenities": [
+        {
+          "icon": "\ud83c\udfd5\ufe0f",
+          "label": "Creek"
+        },
+        {
+          "icon": "\ud83c\udfde\ufe0f",
+          "label": "River"
+        }
+      ],
+      "image_url": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=900&q=70&auto=format&fit=crop",
+      "image_is_real": false
+    },
+    "103": {
+      "name": "Scarlett Oaks",
+      "location": "Morgan County, Georgia",
+      "lat": 33.6,
+      "lng": -83.47,
+      "price_usd": 13500000,
+      "acres": 1028,
+      "land_type": "recreational/hunting",
+      "source": "LandWatch",
+      "url": "https://www.landwatch.com/morgan-county-georgia-recreational-property-for-sale/pid/423898076",
+      "days_on_market": null,
+      "water_features": "Flowing creeks, lakes, elevations ranging from rolling ridges to bottomlands",
+      "mineral_rights": "unknown",
+      "conservation_easement": "unknown",
+      "conservation_easement_notes": "Mixed signals: some aggregator sites tag the listing under 'land with conservation value,' but the actual listing text does not confirm a recorded easement and the agent disclaimer tells buyers to 'verify... easements through independent inspection.' Treating as unconfirmed rather than guessing.",
+      "notes": "1,028-acre legacy estate near historic Madison, GA assembled over 40+ years; QDMA-managed trophy whitetail/turkey property with a 10,000 sqft residence. One of Morgan County's most significant private landholdings.",
+      "id": "103",
+      "price_per_acre": 13132.3,
+      "date_added": "2026-11-29",
+      "amenities": [
+        {
+          "icon": "\ud83c\udff9",
+          "label": "Hunting/wildlife"
+        },
+        {
+          "icon": "\ud83c\udfe0",
+          "label": "House/lodge"
+        }
+      ],
+      "image_url": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=900&q=70&auto=format&fit=crop",
+      "image_is_real": false
+    },
+    "104": {
+      "name": "Abiquiu Valley Farm",
+      "location": "Rio Arriba County, New Mexico",
+      "lat": 36.23,
+      "lng": -106.32,
+      "price_usd": 13500000,
+      "acres": 228.3,
+      "land_type": "farmland",
+      "source": "Hall and Hall",
+      "url": "https://hallhall.com/property-for-sale/new-mexico/abiquiu-valley-farms/a09Nu00000Ifxhh/",
+      "days_on_market": 10,
+      "water_features": "1.4\u00b1 miles of Rio Chama (Chama River) frontage, ~70 irrigated acres, private pond",
+      "mineral_rights": "unknown",
+      "conservation_easement": "unknown",
+      "conservation_easement_notes": "No conservation easement mentioned in listing; status unconfirmed.",
+      "notes": "Exceptional 228-acre tract (below the usual 500-acre floor but included for major river frontage per standing criteria). Actress Marsha Mason's former certified-organic biodynamic herb farm near Abiquiu, 50 min north of Santa Fe; includes a 7,294 sqft Theodore Waddell-designed adobe residence and unlimited/over-the-counter elk tags (Game Unit 51A). Relisted this month at $13.5M, down from a $16M 2024 ask.",
+      "id": "104",
+      "price_per_acre": 59132.72,
+      "date_added": "2026-11-29",
+      "amenities": [
+        {
+          "icon": "\ud83c\udfde\ufe0f",
+          "label": "River"
+        },
+        {
+          "icon": "\ud83c\udf3e",
+          "label": "Farmland"
+        },
+        {
+          "icon": "\ud83c\udfe0",
+          "label": "House/lodge"
+        }
+      ],
+      "image_url": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900&q=70&auto=format&fit=crop",
+      "image_is_real": false
     }
   }
 }
